@@ -1,0 +1,134 @@
+/* Custom styles for campaign dashboard */
+
+/* Import Thai font */
+@import url('https://fonts.googleapis.com/css2?family=Sarabun:wght@300;400;500;600;700&display=swap');
+
+body {
+    font-family: 'Sarabun', 'Prompt', sans-serif;
+}
+
+/* Navigation button hover effects */
+.nav-btn {
+    transition: all 0.3s ease;
+    border-bottom: 2px solid transparent;
+}
+
+.nav-btn:hover {
+    border-bottom-color: #3B82F6;
+    color: #3B82F6;
+}
+
+/* Card hover effects */
+.card {
+    transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.card:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.1);
+}
+
+/* Chart containers */
+.chart-container {
+    position: relative;
+    height: 300px;
+    margin: 20px 0;
+}
+
+/* Timeline styles */
+.timeline-item {
+    border-left: 3px solid #3B82F6;
+    padding-left: 20px;
+    margin-bottom: 20px;
+    position: relative;
+}
+
+.timeline-item::before {
+    content: '';
+    position: absolute;
+    left: -8px;
+    top: 0;
+    width: 12px;
+    height: 12px;
+    background: #3B82F6;
+    border-radius: 50%;
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .chart-container {
+        height: 250px;
+    }
+    
+    .timeline-item {
+        padding-left: 15px;
+    }
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #888;
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #555;
+}
+
+/* Loading animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255,255,255,.3);
+    border-radius: 50%;
+    border-top-color: #fff;
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to { transform: rotate(360deg); }
+}
+
+/* Status badges */
+.status-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 4px 12px;
+    border-radius: 20px;
+    font-size: 12px;
+    font-weight: 500;
+}
+
+.status-online {
+    background-color: #D1FAE5;
+    color: #065F46;
+}
+
+.status-offline {
+    background-color: #FEF3C7;
+    color: #92400E;
+}
+
+.status-positive {
+    background-color: #D1FAE5;
+    color: #065F46;
+}
+
+.status-neutral {
+    background-color: #E5E7EB;
+    color: #374151;
+}
+
+.status-negative {
+    background-color: #FEE2E2;
+    color: #991B1B;
+}
